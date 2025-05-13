@@ -1,4 +1,4 @@
-## 🎮 Instrucciones de Juego
+# 🎮 Instrucciones de Juego
 
 * ⬆⬇⬅️➡️ Teclas direccionales: Mover personaje
 * ⏎ Barra espaciadora o ⬆: Saltar
